@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="VERDANTIS — справочник по друидам World of Warcraft: специализации, билды и гайды.">
+  <title>VERDANTIS — The Druid Chronicles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="VERDANTIS home"><span class="brand-mark">✳</span><span>VERDANTIS<small>THE DRUID CHRONICLES</small></span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="active" href="#home">Главная</a><a href="#specs">Специализации</a><a href="#guides">Гайды</a><a href="#community">Сообщество</a>
+    </nav>
+    <div class="top-actions"><button class="lang" id="langBtn">RU <span>⌄</span></button><a class="discord-link" href="#community">Discord ↗</a></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> БИБЛИОТЕКА ЗНАНИЙ О ДРУИДАХ</div>
+        <h1>Сила природы.<br><em>Знание друидов.</em></h1>
+        <p class="hero-lead">Твой ориентир в мире друидов World of Warcraft. Специализации, билды, тактики и знания сообщества — в одном месте.</p>
+        <div class="hero-buttons"><a class="button button-primary" href="#specs">Изучить специализации <span>↗</span></a><a class="text-button" href="#guides">Смотреть гайды <span>→</span></a></div>
+        <div class="hero-meta"><span><i></i> 4 специализации</span><span>Обновляемая база знаний</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Друид в таинственном изумрудном лесу">
+        <div class="art-glow"></div><div class="art-ring"></div>
+        <div class="art-caption"><span>01 / THE CALL OF NATURE</span><b>Природа помнит всё.</b></div>
+        <div class="art-leaf leaf-a">✦</div><div class="art-leaf leaf-b">✧</div><div class="art-leaf leaf-c">✳</div>
+      </div>
+    </section>
+
+    <section class="section" id="specs">
+      <div class="section-heading"><div><div class="eyebrow">ПУТЬ ДРУИДА</div><h2>Выбери свою <em>природу</em></h2></div><a class="subtle-link" href="#guides">Все материалы <span>→</span></a></div>
+      <div class="spec-grid">
+        <article class="spec-card balance"><div class="spec-top"><span class="spec-symbol">☾</span><span class="spec-role">DAMAGE · CASTER</span></div><div class="spec-art art-balance"></div><h3>Баланс</h3><p>Сила луны и солнца. Управляй звёздной энергией и сокрушай врагов на расстоянии.</p><a href="#guides">О специализации <span>↗</span></a></article>
+        <article class="spec-card feral"><div class="spec-top"><span class="spec-symbol">⌁</span><span class="spec-role">DAMAGE · MELEE</span></div><div class="spec-art art-feral"></div><h3>Сила зверя</h3><p>Стремительность хищника, точность и ярость в ближнем бою.</p><a href="#guides">О специализации <span>↗</span></a></article>
+        <article class="spec-card guardian"><div class="spec-top"><span class="spec-symbol">♧</span><span class="spec-role">TANK</span></div><div class="spec-art art-guardian"></div><h3>Страж</h3><p>Несокрушимая защита. Стань опорой союзников и хранителем стаи.</p><a href="#guides">О специализации <span>↗</span></a></article>
+        <article class="spec-card resto"><div class="spec-top"><span class="spec-symbol">❋</span><span class="spec-role">HEALER</span></div><div class="spec-art art-resto"></div><h3>Исцеление</h3><p>Жизненная сила природы. Исцеляй союзников и возвращай жизнь полю боя.</p><a href="#guides">О специализации <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="feature-row" id="guides">
+      <div><div class="eyebrow">ЗНАНИЯ, КОТОРЫЕ РАСТУТ</div><h2>Всё необходимое.<br><em>Ничего лишнего.</em></h2><p>Практичные руководства, подборки талантов и полезные материалы. Мы хотим собрать знания из проверенных источников и опыта игроков.</p><a class="button button-outline" href="#community">Перейти к материалам <span>→</span></a></div>
+      <div class="guide-list">
+        <a class="guide-item" href="#community"><span class="guide-icon">⌘</span><span><b>Билды и таланты</b><small>Подборки для разных типов контента</small></span><span class="arrow">↗</span></a>
+        <a class="guide-item" href="#community"><span class="guide-icon">◈</span><span><b>Экипировка и характеристики</b><small>Приоритеты статов и рекомендации</small></span><span class="arrow">↗</span></a>
+        <a class="guide-item" href="#community"><span class="guide-icon">⌖</span><span><b>Ротации и тактики</b><small>Практика для подземелий и рейдов</small></span><span class="arrow">↗</span></a>
+        <a class="guide-item" href="#community"><span class="guide-icon">✳</span><span><b>Формы и способности</b><small>Справочник по обликам друида</small></span><span class="arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="community" id="community"><div class="community-mark">✳</div><div><div class="eyebrow">СИЛА В СООБЩЕСТВЕ</div><h2>Знания рождаются <em>вместе.</em></h2><p>В будущем здесь появятся отобранные обсуждения Discord, советы опытных игроков и ссылки на первоисточники. Никаких выдуманных билдов — только материалы с указанием источника.</p></div><a class="button button-primary" href="https://discord.com/" target="_blank" rel="noreferrer">Открыть Discord ↗</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✳</span><span>VERDANTIS<small>THE DRUID CHRONICLES</small></span></a><span>Фанатский информационный проект. Не связан с Blizzard Entertainment.</span><span>© 2026 VERDANTIS</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
